@@ -1,0 +1,68 @@
+{
+  "enabledMcpjsonServers": [
+    "playwright"
+  ],
+  "enableAllProjectMcpServers": true,
+  "allowedPrompts": [
+    {
+      "tool": "Bash",
+      "prompt": "install dependencies"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "run development server"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "run build"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "run tests"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "run linter"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "type check"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "git operations"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "create git commit"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "create pull request"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "check git status"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "list files and directories"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "clear caches"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "install playwright browsers"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "read file contents"
+    },
+    {
+      "tool": "Bash",
+      "prompt": "search files"
+    }
+  ]
+}
